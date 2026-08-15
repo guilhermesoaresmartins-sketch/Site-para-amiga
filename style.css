@@ -1,0 +1,512 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --rosa: #f5a6c8;
+    --amarelo: #f8df75;
+    --azul: #9bc9e8;
+
+    --fundo: #fffafc;
+    --texto: #242424;
+    --cinza: #777;
+    --borda: #e9e1e5;
+}
+
+body {
+    background: var(--fundo);
+    color: var(--texto);
+
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+
+    padding-bottom: 90px;
+}
+
+
+/* =========================
+   CABEÇALHO
+========================= */
+
+header {
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 22px;
+
+    position: sticky;
+    top: 0;
+
+    background: rgba(255, 250, 252, 0.92);
+
+    backdrop-filter: blur(10px);
+
+    z-index: 10;
+}
+
+header h1 {
+    font-size: 18px;
+
+    font-weight: 400;
+
+    letter-spacing: 5px;
+}
+
+header button {
+    background: none;
+
+    border: none;
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+    color: var(--texto);
+}
+
+
+/* =========================
+   PERFIL
+========================= */
+
+.profile {
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 35px 22px 20px;
+}
+
+.avatar {
+    width: 75px;
+    height: 75px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        var(--rosa),
+        var(--amarelo),
+        var(--azul)
+    );
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 30px;
+
+    box-shadow: 0 8px 25px rgba(245, 166, 200, 0.25);
+}
+
+.profile-info h2 {
+    font-size: 24px;
+
+    font-weight: 400;
+
+    margin-bottom: 8px;
+}
+
+.profile-info p {
+    font-size: 12px;
+
+    line-height: 1.6;
+
+    color: var(--cinza);
+}
+
+
+/* =========================
+   BIO
+========================= */
+
+.bio {
+    padding: 20px 22px 35px;
+}
+
+.bio > p {
+    max-width: 300px;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    color: #555;
+}
+
+.stats {
+    display: flex;
+
+    gap: 25px;
+
+    margin-top: 20px;
+
+    font-size: 11px;
+
+    color: var(--cinza);
+}
+
+.stats strong {
+    color: var(--texto);
+
+    font-weight: 400;
+}
+
+
+/* =========================
+   FEED
+========================= */
+
+.feed {
+    width: 100%;
+}
+
+.photo-card {
+    margin-bottom: 45px;
+
+    animation: aparecer 0.8s ease;
+}
+
+.photo-card img {
+    width: 100%;
+
+    height: 430px;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* =========================
+   INFORMAÇÕES DA FOTO
+========================= */
+
+.photo-info {
+    position: relative;
+
+    padding: 14px 22px;
+}
+
+.photo-info span {
+    font-size: 9px;
+
+    color: #999;
+
+    letter-spacing: 1px;
+}
+
+.photo-info p {
+    margin-top: 7px;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    max-width: 80%;
+}
+
+.heart {
+    position: absolute;
+
+    right: 22px;
+    top: 22px;
+
+    background: none;
+
+    border: none;
+
+    font-size: 24px;
+
+    cursor: pointer;
+
+    color: var(--rosa);
+
+    transition: 0.2s;
+}
+
+.heart:hover {
+    transform: scale(1.15);
+}
+
+.heart.liked {
+    transform: scale(1.25);
+
+    color: #ed6b9d;
+}
+
+
+/* =========================
+   MÚSICA
+========================= */
+
+.music {
+    padding: 30px 22px;
+}
+
+.music-title {
+    font-size: 10px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 2px;
+
+    color: var(--cinza);
+
+    margin-bottom: 12px;
+}
+
+.music-player {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 12px;
+
+    background: linear-gradient(
+        90deg,
+        rgba(245, 166, 200, 0.25),
+        rgba(248, 223, 117, 0.25),
+        rgba(155, 201, 232, 0.25)
+    );
+
+    border: 1px solid var(--borda);
+
+    border-radius: 12px;
+}
+
+.album {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: var(--azul);
+
+    border-radius: 8px;
+
+    font-size: 20px;
+}
+
+.music-player strong {
+    display: block;
+
+    font-size: 12px;
+
+    font-weight: 400;
+}
+
+.music-player small {
+    display: block;
+
+    margin-top: 5px;
+
+    color: var(--cinza);
+
+    font-size: 10px;
+}
+
+.music-player button {
+    margin-left: auto;
+
+    border: none;
+
+    background: var(--rosa);
+
+    width: 35px;
+    height: 35px;
+
+    border-radius: 50%;
+
+    font-size: 12px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.music-player button:hover {
+    transform: scale(1.1);
+}
+
+
+/* =========================
+   PENSAMENTOS
+========================= */
+
+.thoughts {
+    padding: 40px 22px;
+}
+
+.thoughts h2 {
+    font-size: 18px;
+
+    font-weight: 400;
+
+    margin-bottom: 25px;
+}
+
+.thought {
+    padding: 20px 0;
+
+    border-top: 1px solid var(--borda);
+}
+
+.thought span {
+    font-size: 9px;
+
+    color: #999;
+}
+
+.thought p {
+    margin-top: 8px;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================
+   MENU INFERIOR
+========================= */
+
+.bottom-nav {
+    position: fixed;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+
+    height: 70px;
+
+    background: rgba(255, 250, 252, 0.95);
+
+    backdrop-filter: blur(12px);
+
+    border-top: 1px solid var(--borda);
+
+    display: flex;
+
+    justify-content: space-around;
+
+    z-index: 20;
+}
+
+.bottom-nav button {
+    width: 25%;
+
+    border: none;
+
+    background: none;
+
+    font-size: 19px;
+
+    cursor: pointer;
+
+    color: #555;
+
+    transition: 0.2s;
+}
+
+.bottom-nav button:hover {
+    color: var(--rosa);
+
+    transform: translateY(-2px);
+}
+
+.bottom-nav small {
+    display: block;
+
+    margin-top: 4px;
+
+    font-size: 8px;
+
+    color: #888;
+}
+
+
+/* =========================
+   ANIMAÇÃO
+========================= */
+
+@keyframes aparecer {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+
+}
+.add-photo {
+    padding: 20px 22px 40px;
+}
+
+.add-photo-button {
+    min-height: 130px;
+
+    border: 1px dashed var(--rosa);
+
+    border-radius: 16px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    cursor: pointer;
+
+    background: linear-gradient(
+        135deg,
+        rgba(245, 166, 200, 0.12),
+        rgba(248, 223, 117, 0.12),
+        rgba(155, 201, 232, 0.12)
+    );
+
+    transition: 0.25s;
+}
+
+.add-photo-button:hover {
+    transform: translateY(-3px);
+
+    border-color: var(--azul);
+}
+
+.add-photo-button span {
+    font-size: 32px;
+
+    color: var(--rosa);
+}
+
+.add-photo-button p {
+    font-size: 11px;
+
+    color: #777;
+
+    letter-spacing: 0.5px;
+  }
