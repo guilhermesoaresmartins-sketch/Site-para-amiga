@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ingrid</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <h1>Ingrid</h1>
+
+        <button id="menuBtn">☰</button>
+    </header>
+
+    <main>
+
+        <!-- PERFIL -->
+        <section class="profile">
+
+            <div class="avatar">
+                <span>l</span>
+            </div>
+
+            <div class="profile-info">
+                <h2>Ingrid</h2>
+
+                <p>
+                    pequenos momentos,<br>
+                    grandes memórias.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- BIO -->
+        <section class="bio">
+
+            <p>
+                fotografias, músicas e coisas
+                que eu não quero esquecer.
+            </p>
+
+            <div class="stats">
+                <span><strong>24</strong> fotos</span>
+                <span><strong>07</strong> álbuns</span>
+            </div>
+
+        </section>
+
+
+        <!-- FEED -->
+
+        <section class="feed">
+
+    <div class="add-photo">
+
+        <label for="photoInput" class="add-photo-button">
+            <span>＋</span>
+            <p>adicionar uma memória</p>
+        </label>
+
+        <input
+            type="file"
+            id="photoInput"
+            accept="image/*"
+            hidden
+        >
+
+    </div>
+
+</section>
+
+
+            <article class="photo-card">
+
+                <img src="images/foto2.jpg" alt="Fotografia">
+
+                <div class="photo-info">
+                    <span>10.08.2026</span>
+
+                    <p>
+                        algumas coisas ficam melhores
+                        quando ninguém está olhando.
+                    </p>
+
+                    <button class="heart">♡</button>
+                </div>
+
+            </article>
+
+
+            <article class="photo-card">
+
+                <img src="images/foto3.jpg" alt="Fotografia">
+
+                <div class="photo-info">
+                    <span>02.08.2026</span>
+
+                    <p>
+                        um dia qualquer.
+                    </p>
+
+                    <button class="heart">♡</button>
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- MÚSICA -->
+
+        <section class="music">
+
+    <p class="music-title">now playing</p>
+
+    <div class="music-player">
+
+        <div class="album">
+            ♪
+        </div>
+
+        <div class="music-info">
+            <strong>Deusa</strong>
+            <small>BK'</small>
+        </div>
+
+        <a 
+            href="https://open.spotify.com/track/18KyJgSmfIPEsimWshBojB?si=VD4K0qs0TjCWgxqJtWjtjA&utm_source=copy-link"
+            target="_blank"
+            class="play-button"
+        >
+                  ▶
+        </a>
+
+    </div>
+
+</section>
+
+        </section>
+
+
+        <!-- PENSAMENTOS -->
+
+        <section class="thoughts">
+
+            <h2>pensamentos</h2>
+
+            <div class="thought">
+                <span>13.08.26</span>
+
+                <p>
+                    talvez algumas memórias
+                    mereçam ficar guardadas.
+                </p>
+            </div>
+
+            <div class="thought">
+                <span>07.08.26</span>
+
+                <p>
+                    gosto dos dias que não
+                    precisam acontecer nada.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- MENU INFERIOR -->
+
+    <nav class="bottom-nav">
+
+        <button>⌂<small>início</small></button>
+
+        <button>✦<small>álbuns</small></button>
+
+        <button>♡<small>favoritos</small></button>
+
+        <button>◉<small>perfil</small></button>
+
+    </nav>
+
+
+    <script src="script.js"></script>
+    <img src="images/foto1.jpg">
+
+</body>
+  </html>
